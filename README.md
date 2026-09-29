@@ -1,15 +1,21 @@
-### Hello there 👋
+# Hi, I'm Rajan Subedi 👋
 
-#### Computer Engineering Student by day ☼ and Open Source Contributor by night ☾
+I'm a Computer Engineering graduate based in Pokhara, Nepal. I enjoy building web applications and solving practical problems with software. I'm currently seeking opportunities in software development.
 
-[Know more about me](https://www.subedirajan.com.np/);<br>
-Based in Pokhara, Nepal;<br>
+## Projects
 
-- ⚙️ I use daily: `.html, .css, .javascript, .react, .nodejs`
-- 💬 `ping` me about **Software development, React, or how to tackle algorithm challenges.**
-- 📫 How to reach me: [subedi1680@gmail.com](mailto:subedi1680@gmail.com)
-- ⚡ Fun fact: I can solve rubiks cube in under 2 mins.
-- 🎓 Currently learning : Python + Django
+- **[CHAUTARI](https://github.com/subedi1680/CHAUTARI)** — A community portal for discussions and multimedia sharing, built with React, Node.js, Express, and MongoDB.
+- **[eMATADAN](https://github.com/subedi1680/eMATADAN)** — An online voting application with voter registration, candidate management, voting, and results, built with PHP and MySQL.
+- **[JobBridge](https://github.com/subedi1680/JobBridge)** — A job portal with job posting, search, and application management.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=subedi1680&label=Profile%20views&color=0e75b6&style=plastic" alt="subedi1680" /> </p>
+## Skills
 
+**Languages:** JavaScript, Python, PHP, C, C++  
+**Web:** React, Node.js, Express, Django, HTML, CSS  
+**Databases:** MongoDB, MySQL  
+**Tools:** Git, GitHub
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/subedi1680/)
+- [Portfolio](https://subedirajan.com.np/)
