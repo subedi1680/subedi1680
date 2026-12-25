@@ -36,7 +36,7 @@ We built tools to manage candidates, cast ballots, and view results. The demo ke
 
 | Area | Technologies |
 | --- | --- |
-| Languages | JavaScript, PHP, Python, C, C++ |
+| Languages | JavaScript, PHP |
 | Frontend | React, HTML, CSS, Vite |
 | Backend | Node.js, Express, Django |
 | Data | MongoDB, MySQL, Redis |
